@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GestionPedidos.Dominio/GestionPedidos.Dominio.csproj" />
+    <Project Path="src/GestionPedidos.Aplicacion/GestionPedidos.Aplicacion.csproj" />
+    <Project Path="src/GestionPedidos.Infraestructura/GestionPedidos.Infraestructura.csproj" />
+    <Project Path="src/GestionPedidos.Api/GestionPedidos.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GestionPedidos.Tests/GestionPedidos.Tests.csproj" />
+  </Folder>
+</Solution>

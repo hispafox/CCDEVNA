@@ -1,0 +1,10 @@
+@use 'styles/tokens';
+
+html, body {
+  margin: 0;
+  font-family: var(--fuente-base);
+  font-size: var(--tamano-fuente-base);
+  line-height: var(--alto-linea-base);
+  color: var(--color-texto);
+  background: var(--color-superficie-suave);
+}
